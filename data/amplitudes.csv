@@ -1,0 +1,9 @@
+target,condition,low,high,positives,cnn_tp,hybrid_tp
+pulp,nominal,0.055,0.15,150,50,56
+pulp,nominal,0.15,0.245,177,116,141
+pulp,reduced,0.055,0.15,150,122,83
+pulp,reduced,0.15,0.245,177,161,147
+kernel,nominal,0.085,0.2025,112,46,43
+kernel,nominal,0.2025,0.32,108,81,79
+kernel,reduced,0.085,0.2025,112,57,55
+kernel,reduced,0.2025,0.32,108,85,87

@@ -1,0 +1,94 @@
+pulp          0         1     
+kernel        0    1    0    1
+split                         
+test        487  146  253   74
+train       690  245  434  167
+validation  165   65  120   34
+      model condition     AP  AUROC  Brier  precision  sensitivity  specificity     F1  exact  missed_any  false_referrals  both_detected  wrong_single
+Handcrafted   nominal 0.4951 0.6504 0.1720     0.3506       0.8025       0.3585 0.4685 0.1740          11              460             31            63
+Handcrafted   reduced 0.4728 0.6367 0.1775     0.3578       0.8191       0.3420 0.4712 0.1625           7              475             46            77
+    Shallow   nominal 0.6628 0.7832 0.1525     0.5927       0.6169       0.7842 0.5898 0.5542         126              187             29            27
+    Shallow   reduced 0.6219 0.7555 0.1916     0.4257       0.7687       0.5083 0.5346 0.3510          27              390             43            50
+        CNN   nominal 0.7067 0.8015 0.1441     0.7298       0.5425       0.8871 0.6178 0.6167         182              109             16            14
+        CNN   reduced 0.5934 0.7348 0.2143     0.4431       0.7554       0.5386 0.5473 0.3583          41              382             34            41
+  Intensity   nominal 0.7498 0.8128 0.1394     0.6892       0.6584       0.8267 0.6610 0.6031         123              154             29            16
+  Intensity   reduced 0.6468 0.7602 0.1746     0.4316       0.7513       0.5867 0.5476 0.4083          56              326             34            36
+   Geometry   nominal 0.7667 0.8268 0.1328     0.7222       0.6168       0.8444 0.6443 0.6146         129              140             21            20
+   Geometry   reduced 0.6850 0.7855 0.1647     0.4947       0.7104       0.6803 0.5791 0.4865          73              274             33            36
+     Global   nominal 0.7400 0.8206 0.1432     0.6634       0.7400       0.7672 0.6788 0.5812          78              225             34            17
+     Global   reduced 0.6588 0.7731 0.1797     0.3881       0.8650       0.3878 0.5306 0.2729           3              461             46            31
+     Hybrid   nominal 0.7704 0.8267 0.1329     0.7672       0.5785       0.9038 0.6530 0.6594         161               83             20            13
+     Hybrid   reduced 0.6836 0.7851 0.1659     0.5166       0.6744       0.7403 0.5848 0.5281          93              222             29            37
+      model condition target  threshold  TN  FP  FN  TP     AP  AUROC  Brier  precision  sensitivity  specificity     F1
+Handcrafted   nominal   pulp     0.2978 364 269  92 235 0.7172 0.7450 0.1662     0.4663       0.7187       0.5750 0.5656
+Handcrafted   nominal kernel     0.2136 105 635  25 195 0.2730 0.5558 0.1778     0.2349       0.8864       0.1419 0.3714
+Handcrafted   reduced   pulp     0.2978 391 242  99 228 0.6906 0.7398 0.1730     0.4851       0.6972       0.6177 0.5721
+Handcrafted   reduced kernel     0.2136  49 691  13 207 0.2549 0.5335 0.1820     0.2305       0.9409       0.0662 0.3703
+        CNN   nominal   pulp     0.4373 502 131 161 166 0.6128 0.7303 0.1897     0.5589       0.5076       0.7930 0.5321
+        CNN   nominal kernel     0.4480 726  14  93 127 0.8007 0.8726 0.0985     0.9007       0.5773       0.9811 0.7036
+        CNN   reduced   pulp     0.4373 166 467  44 283 0.5244 0.6628 0.2822     0.3773       0.8654       0.2622 0.5255
+        CNN   reduced kernel     0.4480 603 137  78 142 0.6623 0.8068 0.1464     0.5090       0.6455       0.8149 0.5691
+     Hybrid   nominal   pulp     0.3866 524 109 130 197 0.7415 0.7823 0.1676     0.6438       0.6024       0.8278 0.6224
+     Hybrid   nominal kernel     0.4603 725  15  98 122 0.7993 0.8710 0.0983     0.8905       0.5545       0.9797 0.6835
+     Hybrid   reduced   pulp     0.3866 418 215  97 230 0.7094 0.7683 0.1824     0.5169       0.7034       0.6603 0.5959
+     Hybrid   reduced kernel     0.4603 607 133  78 142 0.6577 0.8020 0.1494     0.5164       0.6455       0.8203 0.5737
+ model condition  seed    mAP  AP_pulp  AP_kernel
+   CNN   nominal    13 0.6111   0.5040     0.7181
+   CNN   nominal    37 0.6450   0.5878     0.7021
+   CNN   nominal    73 0.6531   0.5454     0.7608
+   CNN   reduced    13 0.4882   0.4551     0.5212
+   CNN   reduced    37 0.5452   0.4867     0.6038
+   CNN   reduced    73 0.5195   0.4407     0.5982
+Hybrid   nominal    13 0.7190   0.7197     0.7182
+Hybrid   nominal    37 0.7212   0.7375     0.7049
+Hybrid   nominal    73 0.7481   0.7340     0.7622
+Hybrid   reduced    13 0.6021   0.6881     0.5161
+Hybrid   reduced    37 0.6508   0.7004     0.6013
+Hybrid   reduced    73 0.6385   0.6789     0.5982
+              comparison             condition endpoint  estimate       lo       hi
+             Handcrafted               nominal     mean   0.49508  0.45044  0.54231
+                 Shallow               nominal     mean   0.66277  0.61984  0.70114
+                     CNN               nominal     mean   0.70673  0.67093  0.74217
+               Intensity               nominal     mean   0.74978  0.70792  0.79057
+                Geometry               nominal     mean   0.76668  0.72696  0.80401
+                  Global               nominal     mean   0.73996  0.69972  0.77621
+                  Hybrid               nominal     mean   0.77037  0.73139  0.80698
+Hybrid minus Handcrafted               nominal     mean   0.27529  0.24631  0.29779
+    Hybrid minus Shallow               nominal     mean   0.10761  0.07142  0.14126
+        Hybrid minus CNN               nominal     pulp   0.12868  0.07623  0.17307
+        Hybrid minus CNN               nominal   kernel  -0.00139 -0.00607  0.00331
+        Hybrid minus CNN               nominal     mean   0.06364  0.03695  0.08668
+  Hybrid minus Intensity               nominal     mean   0.02059  0.01204  0.03015
+   Hybrid minus Geometry               nominal     mean   0.00369  0.00121  0.00636
+     Hybrid minus Global               nominal     mean   0.03042  0.00727  0.05242
+             Handcrafted               reduced     mean   0.47275  0.42653  0.52455
+                 Shallow               reduced     mean   0.62191  0.56882  0.67302
+                     CNN               reduced     mean   0.59337  0.54930  0.63734
+               Intensity               reduced     mean   0.64677  0.59265  0.69864
+                Geometry               reduced     mean   0.68500  0.63805  0.73039
+                  Global               reduced     mean   0.65881  0.60545  0.70543
+                  Hybrid               reduced     mean   0.68358  0.63573  0.72970
+Hybrid minus Handcrafted               reduced     mean   0.21082  0.18015  0.23564
+    Hybrid minus Shallow               reduced     mean   0.06167  0.01412  0.10638
+        Hybrid minus CNN               reduced     pulp   0.18500  0.13117  0.22704
+        Hybrid minus CNN               reduced   kernel  -0.00459 -0.01085  0.00054
+        Hybrid minus CNN               reduced     mean   0.09020  0.06346  0.11095
+  Hybrid minus Intensity               reduced     mean   0.03681  0.02423  0.04976
+   Hybrid minus Geometry               reduced     mean  -0.00143 -0.00597  0.00341
+     Hybrid minus Global               reduced     mean   0.02476  0.00107  0.04494
+             Handcrafted reduced minus nominal     mean  -0.02233 -0.04258 -0.00289
+                 Shallow reduced minus nominal     mean  -0.04086 -0.06223 -0.02251
+                     CNN reduced minus nominal     mean  -0.11336 -0.13570 -0.08884
+               Intensity reduced minus nominal     mean  -0.10302 -0.13264 -0.07313
+                Geometry reduced minus nominal     mean  -0.08168 -0.10960 -0.05451
+                  Global reduced minus nominal     mean  -0.08115 -0.10421 -0.06037
+                  Hybrid reduced minus nominal     mean  -0.08680 -0.11496 -0.06022
+target condition    low   high  positives  cnn_tp  hybrid_tp
+  pulp   nominal 0.0550 0.1500        150      50         56
+  pulp   nominal 0.1500 0.2450        177     116        141
+  pulp   reduced 0.0550 0.1500        150     122         83
+  pulp   reduced 0.1500 0.2450        177     161        147
+kernel   nominal 0.0850 0.2025        112      46         43
+kernel   nominal 0.2025 0.3200        108      81         79
+kernel   reduced 0.0850 0.2025        112      57         55
+kernel   reduced 0.2025 0.3200        108      85         87

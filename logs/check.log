@@ -1,0 +1,9 @@
+  condition  permutation      pulp    kernel   mean_AP
+0   nominal            0  0.741459  0.799289  0.770374
+1   reduced            0  0.709429  0.657722  0.683575
+               pulp                                  kernel                                 mean_AP                              
+               mean       std       min       max      mean       std       min       max      mean       std       min       max
+condition                                                                                                                        
+nominal    0.422819  0.019921  0.380389  0.490267  0.796663  0.002533  0.788585  0.802549  0.609741  0.010070  0.588369  0.644619
+reduced    0.413900  0.021780  0.374033  0.493916  0.659335  0.003615  0.650993  0.668312  0.536618  0.010898  0.513452  0.578706
+Three encoder checkpoints reproduced the fitted hybrid scores.

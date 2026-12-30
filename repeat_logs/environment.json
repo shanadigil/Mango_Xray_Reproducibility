@@ -1,0 +1,60 @@
+{
+  "start_utc": "2026-12-28T15:41:50.470+00:00",
+  "environment": {
+    "platform": "Debian GNU/Linux 13 (trixie)",
+    "kernel": "6.18.64",
+    "machine": "x86_64",
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "visible_cpus": 9,
+    "affinity_cpu_count": 9,
+    "MemTotal_KiB": 10206448,
+    "device_used": "CPU",
+    "python": "3.12.16",
+    "libraries": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.8",
+      "threadpoolctl": "3.6.0",
+      "joblib": "1.5.3"
+    },
+    "threadpools": [
+      {
+        "internal_api": "openblas",
+        "version": "0.3.30",
+        "num_threads": 1,
+        "architecture": "SkylakeX"
+      },
+      {
+        "internal_api": "openblas",
+        "version": "0.3.30",
+        "num_threads": 1,
+        "architecture": "SkylakeX"
+      },
+      {
+        "internal_api": "openmp",
+        "version": null,
+        "num_threads": 1,
+        "architecture": null
+      }
+    ],
+    "generator_workers": 4,
+    "training_workers_max": 6,
+    "thread_variables": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "source_sha256": {
+    "code/audit.py": "47a803b3f17af723f83d6e7706ab9bb72a63c9e8cb0cea0b394f8bcefc60232c",
+    "code/check.py": "b8152d6bd5fdcab18277df3f951b95367156e99902b3a984a7f607aae3ea969e",
+    "code/evaluate.py": "fc9aa3a2bdb486bfd837fe46d7a92717d32be4dc1e22b8ebf92ed8f2f146d009",
+    "code/figures.py": "0d3d1a570a95f81ed4bb0be497af4ce3c4c39aab7a75fee73ac5ac69073aeb54",
+    "code/phantoms.py": "d7779da1dba67d58840ce5b0fed53100eca53750c8ba11243e822c18eaa35910",
+    "code/seed_analysis.py": "98e2c1349c482b77e2cb4050fcdbb6434ab849ebc1403d880740163b35854200",
+    "code/train.py": "a1610c914545eeaa95f1f6593ee117f5402c3b3ac8d58d3529da01d469c2ff6e",
+    "reproduce.py": "751122a65e1ae28a80cb2e040ef6d827a4d0ff587f323fb2fc8e6edf1d7e4544"
+  }
+}

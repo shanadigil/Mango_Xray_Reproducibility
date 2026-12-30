@@ -1,0 +1,10 @@
+Matched 17 CSV files, 20 encoder checkpoints and one projection archive across both recorded runs.
+All 11 original CSV files retained their original SHA-256 values.
+logs stage times in seconds: {'generate': 7.885, 'train_primary': 64.816, 'evaluate': 5.596, 'check': 6.449, 'audit': 2.184, 'train_extra': 131.371, 'seed_analysis': 4.79, 'plots': 12.914}
+Total recorded stage time in seconds: 236.004
+repeat_logs stage times in seconds: {'generate': 7.681, 'train_primary': 61.662, 'evaluate': 5.874, 'check': 8.309, 'audit': 2.562, 'train_extra': 153.893, 'seed_analysis': 5.659, 'plots': 13.935}
+Total recorded stage time in seconds: 259.574
+Matched 800 training and validation metric records. Wall times are allowed to differ.
+nominal mean paired gain 0.08999498337938969 SD 0.013617238526291117 95% t interval 0.08025379775935754 0.09973616899942184
+reduced mean paired gain 0.1106734367764044 SD 0.010047124079930692 95% t interval 0.10348615718068183 0.11786071637212697
+All recorded-run checks passed.

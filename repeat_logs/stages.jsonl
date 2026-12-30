@@ -1,0 +1,8 @@
+{"stage": "generate", "command": ["python", "code/phantoms.py"], "start_utc": "2026-12-28T15:41:52.570+00:00", "end_utc": "2026-12-28T15:42:00.250+00:00", "elapsed_s": 7.680587, "exit_code": 0}
+{"stage": "train_primary", "command": ["python", "code/train.py"], "start_utc": "2026-12-28T15:42:00.251+00:00", "end_utc": "2026-12-28T15:43:01.913+00:00", "elapsed_s": 61.662029, "exit_code": 0}
+{"stage": "evaluate", "command": ["python", "code/evaluate.py"], "start_utc": "2026-12-28T15:43:01.913+00:00", "end_utc": "2026-12-28T15:43:07.787+00:00", "elapsed_s": 5.874385, "exit_code": 0}
+{"stage": "check", "command": ["python", "code/check.py"], "start_utc": "2026-12-28T15:43:07.788+00:00", "end_utc": "2026-12-28T15:43:16.096+00:00", "elapsed_s": 8.30889, "exit_code": 0}
+{"stage": "audit", "command": ["python", "code/audit.py"], "start_utc": "2026-12-28T15:43:16.097+00:00", "end_utc": "2026-12-28T15:43:18.658+00:00", "elapsed_s": 2.561697, "exit_code": 0}
+{"stage": "train_extra", "command": ["python", "code/train.py", "--extra"], "start_utc": "2026-12-28T15:43:18.659+00:00", "end_utc": "2026-12-28T15:45:52.551+00:00", "elapsed_s": 153.892578, "exit_code": 0}
+{"stage": "seed_analysis", "command": ["python", "code/seed_analysis.py"], "start_utc": "2026-12-28T15:45:52.552+00:00", "end_utc": "2026-12-28T15:45:58.211+00:00", "elapsed_s": 5.659193, "exit_code": 0}
+{"stage": "plots", "command": ["python", "code/figures.py"], "start_utc": "2026-12-28T15:45:58.211+00:00", "end_utc": "2026-12-28T15:46:12.146+00:00", "elapsed_s": 13.934651, "exit_code": 0}
